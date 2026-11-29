@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-29T06:36:53.964Z",
+  "publishedAt": "2026-11-29T06:37:34.964Z",
   "sections": {
     "daily": [
       {
@@ -31,6 +31,10 @@
         "status": "",
         "date": "",
         "related": [
+          {
+            "module": "research",
+            "id": "paper:paper-12114c32-93e2-4166-a34b-4083dc072dfa"
+          },
           {
             "module": "mindmaps",
             "id": "proj-1795782803970"
@@ -321,6 +325,10 @@
           {
             "module": "paths",
             "id": "path-1795782543156"
+          },
+          {
+            "module": "research",
+            "id": "paper:paper-12114c32-93e2-4166-a34b-4083dc072dfa"
           }
         ],
         "duration": 1,
@@ -350,6 +358,10 @@
           {
             "module": "paths",
             "id": "path-1795782543156"
+          },
+          {
+            "module": "research",
+            "id": "paper:paper-12114c32-93e2-4166-a34b-4083dc072dfa"
           }
         ],
         "duration": 1,
@@ -371,6 +383,38 @@
       }
     ],
     "memos": [],
-    "research": []
+    "research": [
+      {
+        "id": "paper:paper-12114c32-93e2-4166-a34b-4083dc072dfa",
+        "title": "Champ",
+        "subtitle": "Unknown · Uploaded",
+        "content": "",
+        "status": "todo",
+        "date": "",
+        "related": [
+          {
+            "module": "paths",
+            "id": "path-1795782543156"
+          },
+          {
+            "module": "mindmaps",
+            "id": "proj-1795782803970"
+          },
+          {
+            "module": "projects",
+            "id": "proj-1795782803970"
+          }
+        ],
+        "duration": 1,
+        "completed": false,
+        "important": false,
+        "kind": "文献",
+        "tags": [],
+        "links": [],
+        "tree": null,
+        "diagram": [],
+        "metrics": []
+      }
+    ]
   }
 }
