@@ -1,1 +1,376 @@
-{"version":1,"publishedAt":"","sections":{"daily":[],"paths":[],"projects":[],"mindmaps":[],"memos":[],"research":[]}}
+{
+  "version": 1,
+  "publishedAt": "2026-11-29T06:36:53.964Z",
+  "sections": {
+    "daily": [
+      {
+        "id": "task-483e1391-73ad-453e-a42f-1c8549f2cde7",
+        "title": "英语六级考试",
+        "subtitle": "",
+        "content": "",
+        "status": "",
+        "date": "2026-11-27",
+        "related": [],
+        "duration": 15,
+        "completed": false,
+        "important": false,
+        "kind": "计划",
+        "tags": [],
+        "links": [],
+        "tree": null,
+        "diagram": [],
+        "metrics": []
+      }
+    ],
+    "paths": [
+      {
+        "id": "path-1795782543156",
+        "title": "多模态音乐动作生成",
+        "subtitle": "研究生方向",
+        "content": "",
+        "status": "",
+        "date": "",
+        "related": [
+          {
+            "module": "mindmaps",
+            "id": "proj-1795782803970"
+          },
+          {
+            "module": "projects",
+            "id": "proj-1795782803970"
+          }
+        ],
+        "duration": 1,
+        "completed": false,
+        "important": false,
+        "kind": "学习路线",
+        "tags": [],
+        "links": [],
+        "tree": {
+          "id": "path-1795782543156",
+          "title": "多模态音乐动作生成",
+          "content": "",
+          "status": "",
+          "related": [],
+          "children": [
+            {
+              "id": "n-1795782543156",
+              "title": "起点: 多模态音乐动作生成",
+              "content": "",
+              "status": "pending",
+              "related": [],
+              "children": []
+            }
+          ]
+        },
+        "diagram": [],
+        "metrics": []
+      },
+      {
+        "id": "path-1795782560556",
+        "title": "视频生成",
+        "subtitle": "暂无描述",
+        "content": "",
+        "status": "",
+        "date": "",
+        "related": [],
+        "duration": 1,
+        "completed": false,
+        "important": false,
+        "kind": "学习路线",
+        "tags": [],
+        "links": [],
+        "tree": {
+          "id": "path-1795782560556",
+          "title": "视频生成",
+          "content": "",
+          "status": "",
+          "related": [],
+          "children": [
+            {
+              "id": "n-1795782560556",
+              "title": "起点: 视频生成",
+              "content": "",
+              "status": "pending",
+              "related": [],
+              "children": []
+            }
+          ]
+        },
+        "diagram": [],
+        "metrics": []
+      },
+      {
+        "id": "path-1795782586673",
+        "title": "全栈学习路线",
+        "subtitle": "vue/react + java",
+        "content": "",
+        "status": "",
+        "date": "",
+        "related": [],
+        "duration": 1,
+        "completed": false,
+        "important": false,
+        "kind": "学习路线",
+        "tags": [],
+        "links": [],
+        "tree": {
+          "id": "path-1795782586673",
+          "title": "全栈学习路线",
+          "content": "",
+          "status": "",
+          "related": [],
+          "children": [
+            {
+              "id": "n-1795782586673",
+              "title": "起点: 全栈学习路线",
+              "content": "",
+              "status": "pending",
+              "related": [],
+              "children": []
+            }
+          ]
+        },
+        "diagram": [],
+        "metrics": []
+      },
+      {
+        "id": "path-1795782607255",
+        "title": "游戏开发",
+        "subtitle": "c#+unity",
+        "content": "",
+        "status": "",
+        "date": "",
+        "related": [],
+        "duration": 1,
+        "completed": false,
+        "important": false,
+        "kind": "学习路线",
+        "tags": [],
+        "links": [],
+        "tree": {
+          "id": "path-1795782607255",
+          "title": "游戏开发",
+          "content": "",
+          "status": "",
+          "related": [],
+          "children": [
+            {
+              "id": "n-1795782607255",
+              "title": "起点: 游戏开发",
+              "content": "",
+              "status": "pending",
+              "related": [],
+              "children": []
+            }
+          ]
+        },
+        "diagram": [],
+        "metrics": []
+      },
+      {
+        "id": "path-1795782632556",
+        "title": "ai路线",
+        "subtitle": "暂无描述",
+        "content": "",
+        "status": "",
+        "date": "",
+        "related": [],
+        "duration": 1,
+        "completed": false,
+        "important": false,
+        "kind": "学习路线",
+        "tags": [],
+        "links": [],
+        "tree": {
+          "id": "path-1795782632556",
+          "title": "ai路线",
+          "content": "",
+          "status": "",
+          "related": [],
+          "children": [
+            {
+              "id": "n-1795782632556",
+              "title": "起点: ai路线",
+              "content": "",
+              "status": "pending",
+              "related": [],
+              "children": []
+            }
+          ]
+        },
+        "diagram": [],
+        "metrics": []
+      },
+      {
+        "id": "path-1795782646887",
+        "title": "嵌入式开发",
+        "subtitle": "暂无描述",
+        "content": "",
+        "status": "",
+        "date": "",
+        "related": [],
+        "duration": 1,
+        "completed": false,
+        "important": false,
+        "kind": "学习路线",
+        "tags": [],
+        "links": [],
+        "tree": {
+          "id": "path-1795782646887",
+          "title": "嵌入式开发",
+          "content": "",
+          "status": "",
+          "related": [],
+          "children": [
+            {
+              "id": "n-1795782646887",
+              "title": "起点: 嵌入式开发",
+              "content": "",
+              "status": "pending",
+              "related": [],
+              "children": []
+            }
+          ]
+        },
+        "diagram": [],
+        "metrics": []
+      },
+      {
+        "id": "path-1795782659546",
+        "title": "日语学习",
+        "subtitle": "暂无描述",
+        "content": "",
+        "status": "",
+        "date": "",
+        "related": [],
+        "duration": 1,
+        "completed": false,
+        "important": false,
+        "kind": "学习路线",
+        "tags": [],
+        "links": [],
+        "tree": {
+          "id": "path-1795782659546",
+          "title": "日语学习",
+          "content": "",
+          "status": "",
+          "related": [],
+          "children": [
+            {
+              "id": "n-1795782659546",
+              "title": "起点: 日语学习",
+              "content": "",
+              "status": "pending",
+              "related": [],
+              "children": []
+            }
+          ]
+        },
+        "diagram": [],
+        "metrics": []
+      },
+      {
+        "id": "path-1795782672837",
+        "title": "英语学习",
+        "subtitle": "暂无描述",
+        "content": "",
+        "status": "",
+        "date": "",
+        "related": [],
+        "duration": 1,
+        "completed": false,
+        "important": false,
+        "kind": "学习路线",
+        "tags": [],
+        "links": [],
+        "tree": {
+          "id": "path-1795782672837",
+          "title": "英语学习",
+          "content": "",
+          "status": "",
+          "related": [],
+          "children": [
+            {
+              "id": "n-1795782672837",
+              "title": "起点: 英语学习",
+              "content": "",
+              "status": "pending",
+              "related": [],
+              "children": []
+            }
+          ]
+        },
+        "diagram": [],
+        "metrics": []
+      }
+    ],
+    "projects": [
+      {
+        "id": "proj-1795782803970",
+        "title": "敦煌舞动作生成",
+        "subtitle": "",
+        "content": "",
+        "status": "",
+        "date": "",
+        "related": [
+          {
+            "module": "mindmaps",
+            "id": "proj-1795782803970"
+          },
+          {
+            "module": "paths",
+            "id": "path-1795782543156"
+          }
+        ],
+        "duration": 1,
+        "completed": false,
+        "important": false,
+        "kind": "项目成果",
+        "tags": [],
+        "links": [],
+        "tree": null,
+        "diagram": [],
+        "metrics": []
+      }
+    ],
+    "mindmaps": [
+      {
+        "id": "proj-1795782803970",
+        "title": "敦煌舞动作生成",
+        "subtitle": "",
+        "content": "",
+        "status": "",
+        "date": "",
+        "related": [
+          {
+            "module": "projects",
+            "id": "proj-1795782803970"
+          },
+          {
+            "module": "paths",
+            "id": "path-1795782543156"
+          }
+        ],
+        "duration": 1,
+        "completed": false,
+        "important": false,
+        "kind": "思维导图",
+        "tags": [],
+        "links": [],
+        "tree": {
+          "id": "root",
+          "title": "敦煌舞动作生成",
+          "content": "",
+          "status": "",
+          "related": [],
+          "children": []
+        },
+        "diagram": [],
+        "metrics": []
+      }
+    ],
+    "memos": [],
+    "research": []
+  }
+}
