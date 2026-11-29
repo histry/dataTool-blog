@@ -1,0 +1,6 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./cfb-CQ3mongN.js","./index-DuWTk7AT.js","./index-C6BPpibA.css","./_commonjs-dynamic-modules-TDtrdbi3.js"])))=>i.map(i=>d[i]);
+import{_ as g}from"./index-DuWTk7AT.js";function h(e){const r=new DataView(e.buffer,e.byteOffset,e.byteLength),n=[];let o=1e5;const f=(u,P,s=0)=>{if(s>30)throw new Error("PPT 结构过于复杂，请下载查看");for(let t=u;t+8<=P;){if(--o<0)throw new Error("PPT 内容过多，请下载查看");const p=r.getUint16(t,!0)&15,c=r.getUint16(t+2,!0),d=r.getUint32(t+4,!0),a=t+8+d;if(a>P)throw new Error("PPT 文件结构不完整");const l=e.subarray(t+8,a);if(p===15)f(t+8,a,s+1);else if(c===4e3||c===4008){const w=(c===4e3?new TextDecoder("utf-16le").decode(l):Array.from(l,i=>String.fromCharCode(i)).join("")).replace(/\r/g,`
+`).split("").filter(i=>i.charCodeAt(0)>=32||i===`
+`||i==="	").join("").trim();w&&n.at(-1)!==w&&n.push(w)}t=a}};if(f(0,e.length),!n.length)throw new Error("未能提取此 PPT 的文字，请下载查看或转存为 PPTX / PDF");return n.join(`
+
+`)}async function _(e){const r=await g(()=>import("./cfb-CQ3mongN.js").then(f=>f.c),__vite__mapDeps([0,1,2,3]),import.meta.url),n=r.read(e,{type:"array"}),o=r.find(n,"PowerPoint Document");if(!(o!=null&&o.content))throw new Error("此 PPT 无法读取，可能已加密，请下载原文件查看");return h(new Uint8Array(o.content))}export{_ as legacyPptText,h as pptTextRecords};
