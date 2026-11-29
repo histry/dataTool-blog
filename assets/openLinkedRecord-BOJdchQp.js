@@ -1,0 +1,1 @@
+import{w as e,bm as s,bn as i,bo as c}from"./index-BxazSrKC.js";function w(a){const t=e.getSnapshot().data,o=s(t,a);if(!o){window.alert("原记录已删除，请移除这条关联。");return}if(i(t,o))window.alert("这个模块还有另一条正在编辑的记录。已为你打开该模块，请先关闭当前编辑窗口，再打开关联记录。");else for(const[r,n]of Object.entries(c(t,o)))e.setEditorDraft(r,n);window.location.assign("#/workspace/"+o.section)}export{w as o};
